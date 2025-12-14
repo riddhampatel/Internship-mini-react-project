@@ -31,7 +31,7 @@ const Footer = () => {
           </ul>
         </div>
       </div>
-      <p className="copyright">© 2025 Salon. All rights reserved.</p>
+      <p className="copyright">© 2025 Luminé. All rights reserved.</p>
     </footer>
   );
 };

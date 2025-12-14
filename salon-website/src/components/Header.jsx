@@ -7,7 +7,7 @@ const Header = () => {
     <header className="header">
       <div className="logo">
         <Link to="/" style={{ textDecoration: 'none', color: '#14b8a6' }}>
-          Salon
+          Luminé
         </Link>
       </div>
       <nav>

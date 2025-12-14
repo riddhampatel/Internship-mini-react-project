@@ -12,7 +12,7 @@ const About = () => {
       </div>
       <div className="about-content">
         <img src={IMAGES.about2} alt="About 2" />
-        <p>Our team of experienced stylists ensures personalized attention for every client.Our team of experienced stylists ensures personalized attention for every client.Our team of experienced stylists ensures personalized attention for every client.</p>
+        <p>Our team of experienced stylists ensures personalized attention for every client.Our team of experienced stylists ensures personalized attention for every client.</p>
       </div>
     </div>
   );
