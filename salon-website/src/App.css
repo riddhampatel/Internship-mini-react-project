@@ -1,26 +1,15 @@
-/* Optional container for main pages */
-main {
-  min-height: calc(100vh - 120px); /* Adjust if Header + Footer height is ~120px */
+/* Make entire page take full height */
+html, body, #root {
+  height: 100%;
+  margin: 0;
+  padding: 0;
+  font-family: 'Arial', sans-serif;
+  background-color: #f0fdfa; /* very light teal background */
 }
 
-/* Buttons globally */
-button {
-  font-family: inherit;
-  cursor: pointer;
-  border: none;
-  transition: all 0.3s ease;
-}
-
-/* Optional hover effect for links/buttons */
-a:hover,
-button:hover {
-  color: #10b981;
-}
-
-/* Footer adjustments */
-footer {
-  background-color: #111;
-  color: #fff;
-  padding: 2rem;
-  text-align: left;
+/* App content wrapper */
+.app-content {
+  min-height: calc(100vh - 150px); /* footer height approx */
+  display: flex;
+  flex-direction: column;
 }

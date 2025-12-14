@@ -1,6 +1,6 @@
 .footer {
-  background-color: #111;
-  color: #fff;
+  background-color: #0f766e;
+  color: white;
   padding: 2rem;
   text-align: left;
 }
@@ -14,7 +14,7 @@
 
 .footer-columns div h4 {
   margin-bottom: 0.5rem;
-  color: #14b8a6; /* teal headings */
+  color: #14b8a6;
 }
 
 .footer-columns div ul {
@@ -30,8 +30,8 @@
   margin: 0.2rem 0;
 }
 
-copyright {
+.footer p {
   text-align: center;
   font-size: 0.9rem;
-  color: #aaa;
+  color: #e0f2fe;
 }

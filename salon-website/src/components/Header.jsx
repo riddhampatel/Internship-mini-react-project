@@ -1,36 +1,23 @@
-import React from "react";
-import "./Header.css";
+import React from 'react';
+import { Link } from 'react-router-dom';
+import './Header.css';
 
 const Header = () => {
   return (
     <header className="header">
-      <div className="logo">Salon</div>
+      <div className="logo">
+        <Link to="/" style={{ textDecoration: 'none', color: '#14b8a6' }}>
+          Salon
+        </Link>
+      </div>
       <nav>
         <ul>
-          {/* <li><a href="/">Home</a></li>
-          <li><a href="/about">About</a></li>
-          <li><a href="/services">Services</a></li>
-          <li><a href="/bridal">Bridal</a></li>
-          <li><a href="/contact">Contact</a></li>
-          <li><a href="/signin">Sign In</a></li> */}
-          <li>
-            <a href="#home">Home</a>
-          </li>
-          <li>
-            <a href="#about">About</a>
-          </li>
-          <li>
-            <a href="#services">Services</a>
-          </li>
-          <li>
-            <a href="#bridal">Bridal</a>
-          </li>
-          <li>
-            <a href="#contact">Contact</a>
-          </li>
-          <li>
-            <a href="#signin">Sign In</a>
-          </li>
+          <li><Link to="/">Home</Link></li>
+          <li><Link to="/about">About</Link></li>
+          <li><Link to="/services">Services</Link></li>
+          <li><Link to="/bridal">Bridal</Link></li>
+          <li><Link to="/contact">Contact</Link></li>
+          <li><Link to="/signin">Sign In</Link></li>
         </ul>
       </nav>
     </header>

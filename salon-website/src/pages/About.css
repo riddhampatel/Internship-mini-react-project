@@ -4,12 +4,16 @@
   background-color: #14b8a6; /* teal section */
   text-align: center;
   box-sizing: border-box;
+  min-height: 80vh;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
 }
 
 .about h2 {
   margin-bottom: 2rem;
   font-size: 2.5rem;
-  color: #ffffff; /* high contrast heading */
+  color: #ffffff;
 }
 
 .about-content {
@@ -39,7 +43,7 @@
   font-size: 1.1rem;
   line-height: 1.6;
   text-align: left;
-  color: #e0f2fe; /* light blue text for readability */
+  color: #e0f2fe;
 }
 
 @media (max-width: 768px) {

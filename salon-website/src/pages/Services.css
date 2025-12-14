@@ -1,13 +1,14 @@
 .services {
   padding: 2rem;
   text-align: center;
-  background-color: #d1fae5; /* very light teal for contrast */
+  background-color: #d1fae5; /* very light teal */
+  min-height: 70vh;
 }
 
 .services h1 {
   font-size: 2.5rem;
   margin-bottom: 2rem;
-  color: #0f766e; /* darker teal heading */
+  color: #0f766e;
 }
 
 .services-content {
@@ -27,5 +28,5 @@
 .services-content p {
   font-size: 1.1rem;
   max-width: 400px;
-  color: #065f46; /* dark greenish text */
+  color: #065f46;
 }
