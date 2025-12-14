@@ -1,0 +1,37 @@
+.footer {
+  background-color: #111;
+  color: #fff;
+  padding: 2rem;
+  text-align: left;
+}
+
+.footer-columns {
+  display: flex;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  margin-bottom: 1rem;
+}
+
+.footer-columns div h4 {
+  margin-bottom: 0.5rem;
+  color: #14b8a6; /* teal headings */
+}
+
+.footer-columns div ul {
+  list-style: none;
+  padding: 0;
+}
+
+.footer-columns div ul li {
+  margin-bottom: 0.3rem;
+}
+
+.footer-columns div p {
+  margin: 0.2rem 0;
+}
+
+copyright {
+  text-align: center;
+  font-size: 0.9rem;
+  color: #aaa;
+}

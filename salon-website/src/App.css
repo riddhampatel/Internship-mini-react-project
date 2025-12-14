@@ -1,0 +1,26 @@
+/* Optional container for main pages */
+main {
+  min-height: calc(100vh - 120px); /* Adjust if Header + Footer height is ~120px */
+}
+
+/* Buttons globally */
+button {
+  font-family: inherit;
+  cursor: pointer;
+  border: none;
+  transition: all 0.3s ease;
+}
+
+/* Optional hover effect for links/buttons */
+a:hover,
+button:hover {
+  color: #10b981;
+}
+
+/* Footer adjustments */
+footer {
+  background-color: #111;
+  color: #fff;
+  padding: 2rem;
+  text-align: left;
+}

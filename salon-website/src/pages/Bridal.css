@@ -1,0 +1,32 @@
+.bridal {
+  padding: 2rem;
+  text-align: center;
+  background-color: #e0f2fe; /* light blue section */
+}
+
+.bridal h1 {
+  font-size: 2.5rem;
+  margin-bottom: 2rem;
+  color: #0f766e; /* dark teal heading */
+}
+
+.bridal-images {
+  display: flex;
+  justify-content: center;
+  gap: 2rem;
+  margin-bottom: 2rem;
+  flex-wrap: wrap;
+}
+
+.bridal-images img {
+  width: 40%;
+  border-radius: 1rem;
+  object-fit: cover;
+}
+
+.bridal p {
+  font-size: 1.1rem;
+  max-width: 600px;
+  margin: 0 auto;
+  color: #065f46;
+}
